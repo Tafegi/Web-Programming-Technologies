@@ -3,7 +3,7 @@
 Сайт із практичними роботами з дисципліни «Технології WEB-програмування». Усі роботи зібрані в одному репозиторії та доступні зі спільного головного меню.
 
 **Автор:** Бабіч Андрій, група ШІД-21  
-**Сайт:** [Практичні роботи](https://tafegi.github.io/Web-Programming-Technologies/main/)
+**Сайт:** [Практичні роботи](https://tafegi.github.io/Web-Programming-Technologies/)
 
 ## Практичні роботи
 
@@ -57,84 +57,66 @@ HTML-форма з вбудованою валідацією та адаптив
 - Створення 100 копій початкової картки через `cloneNode(true)` — загалом 101 картка.
 - Закріплена кнопка повернення на початок сторінки.
 - Адаптивне розташування меню на вузьких екранах.
-- Локальне PNG-зображення `img.png`.
-
-### Практичні задачі з JavaScript
-
-Сторінка з 13 задачами на основи JavaScript.
-
-- Вибір задачі зі списку та запуск кнопкою «Виконати».
-- Робота зі змінними, константами, типами даних, шаблонними рядками, масивами та об’єктами.
-- Введення даних через `prompt`, підтвердження дії через `confirm` і виведення повідомлень через `alert`.
-- Виведення результату на сторінку та в консоль браузера.
-
-### М’яч у ціль
-
-Гра на обробку подій клавіатури й миші. Для перемоги потрібно сумістити центри м’яча та кільця й повернути м’яч на 180°.
-
-- Вибір м’яча клавішею `Tab`. Синя рамка позначає фокус.
-- Рух стрілками на 100 пікселів, із `Shift` — на 10, із `Ctrl` — на 1.
-- Поворот на 45° кліком по м’ячу або натисканням пробілу.
-- Перетягування м’яча в кільце з автоматичним вирівнюванням по центру.
-- Відображення координат і кута повороту. Після перемоги керування блокується.
+- Локальне SVG-зображення.
 
 ## Структура проєкту
 
 ```text
 PracticalWorkWeb/
-├── main/
-│   ├── index.html
-│   └── style.css
-├── practical1.1/
-│   ├── practical1.1.html
-│   └── video.mp4
-├── practical1.2/
-│   ├── css/
+├── index.html
+├── README.md
+├── assets/
+│   ├── practical1.1/
+│   │   └── video.mp4
+│   ├── practical1.2/
+│   │   └── arrow-up.svg
+│   └── practical2.1/
+│       └── img.png
+├── css/
+│   ├── Style.css
+│   ├── practical1.2/
+│   │   ├── shared.css
+│   │   ├── style1.2.css
 │   │   ├── section1.css
 │   │   ├── section2.css
 │   │   ├── section3.css
-│   │   ├── section4.css
-│   │   ├── shared.css
-│   │   └── style1.2.css
-│   ├── html/
-│   │   ├── Main.html
-│   │   ├── section1.html
-│   │   ├── section2.html
-│   │   ├── section3.html
-│   │   └── section4.html
-│   ├── arrow-up.svg
-│   └── video.mp4
+│   │   └── section4.css
+│   ├── practical1.3/
+│   │   └── style1.3.css
+│   └── practical2.1/
+│       └── style2.1.css
+├── js/
+│   ├── practical1.3/
+│   │   └── script1.3.js
+│   └── practical2.1/
+│       └── script2.1.js
+├── practical1.1/
+│   └── practical1.1.html
+├── practical1.2/
+│   ├── Main.html
+│   ├── section1/
+│   │   └── section1.html
+│   ├── section2/
+│   │   └── section2.html
+│   ├── section3/
+│   │   └── section3.html
+│   └── section4/
+│       └── section4.html
 ├── practical1.3/
-│   ├── practical1.3.html
-│   ├── script1.3.js
-│   └── style1.3.css
-├── practical2.1/
-│   ├── img.png
-│   ├── practical2.1.html
-│   ├── script2.1.js
-│   ├── style2.1-copy.css
-│   └── style2.1.css
-├── jsBasics/
-│   ├── index.html
-│   └── script.js
-├── ballTask/
-│   ├── ball-methods.js
-│   ├── index.html
-│   ├── script.js
-│   ├── styles.css
-│   └── win-condition.js
-└── README.md
+│   └── practical3.html
+└── practical2.1/
+    └── practical2.1.html
 ```
 
 ## Технології
 
 - **HTML5** — семантична структура сторінок, мультимедіа, таблиці та форми.
 - **CSS3** — оформлення, позиціювання, Flexbox, ефекти наведення та адаптивність.
-- **JavaScript** — обробка форми, дублювання карток, виконання 13 задач і керування м’ячем.
+- **JavaScript** — обробка події відправлення форми та дублювання карток.
 - **GitHub Pages** — публікація сайту.
 
 ## Запуск
 
-Відкрити [сайт онлайн](https://tafegi.github.io/Web-Programming-Technologies/main/) або локально відкрити `main/index.html` у браузері.
+Відкрити [сайт онлайн](https://tafegi.github.io/Web-Programming-Technologies/) або локально відкрити `index.html` у браузері.
 
 Для завантаження зовнішніх зображень і перегляду відео YouTube потрібне підключення до інтернету.
