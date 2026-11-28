@@ -1,8 +1,0 @@
-#section1 > div {
-    display: flow-root;
-}
-
-#section1 img {
-    max-width: 100%;
-    height: auto;
-}
