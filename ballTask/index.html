@@ -1,22 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The ball game</title>
+    <title>М’яч у ціль</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <div class="ball" tabindex="0">
-        <div class="rotation-indicator"></div>
+<main>
+    <h1>М’яч у ціль</h1>
+
+    <p id="instructions">
+        Натисни <kbd>Tab</kbd>, щоб вибрати м’яч. Стрілки рухають його на 100 пікселів,
+        із <kbd>Shift</kbd> — на 10, із <kbd>Ctrl</kbd> — на 1.
+        Клік або пробіл повертає м’яч на 45°.
+    </p>
+
+    <p>
+        Сумісти центри м’яча й кільця та поверни м’яч на 180°.
+        Можна також перетягнути м’яч у кільце.
+    </p>
+
+    <div class="field">
+        <button class="ball" type="button" tabindex="0" draggable="true"
+                aria-label="М’яч" aria-describedby="instructions">
+            <span class="rotation-indicator" aria-hidden="true"></span>
+        </button>
+
+        <div class="ball-target" aria-hidden="true"></div>
     </div>
-    <div class="ball-target"></div>
 
-    <script src="ball-methods.js"></script>
-    <script src="script.js"></script>
-    <script src="win-condition.js"></script>
+    <div class="readout">
+        <span>М’яч <strong id="position"></strong></span>
+        <span>Ціль <strong id="target-position"></strong></span>
+        <span>Поворот <strong id="rotation"></strong></span>
+    </div>
+
+    <p id="result" role="status"></p>
+    <a class="home-button" href="../main/index.html">
+        <span aria-hidden="true">←</span> На головну
+    </a>
+</main>
+
+<script src="ball-methods.js"></script>
+<script src="script.js"></script>
+<script src="win-condition.js"></script>
 </body>
-
 </html>
