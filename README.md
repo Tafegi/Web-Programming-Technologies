@@ -3,7 +3,7 @@
 Сайт із практичними роботами з дисципліни «Технології WEB-програмування». Усі роботи зібрані в одному репозиторії та доступні зі спільного головного меню.
 
 **Автор:** Бабіч Андрій, група ШІД-21  
-**Сайт:** [Практичні роботи](https://tafegi.github.io/Web-Programming-Technologies/)
+**Сайт:** [Практичні роботи](https://tafegi.github.io/Web-Programming-Technologies/main/)
 
 ## Практичні роботи
 
@@ -63,49 +63,39 @@ HTML-форма з вбудованою валідацією та адаптив
 
 ```text
 PracticalWorkWeb/
-├── index.html
-├── README.md
-├── assets/
-│   ├── practical1.1/
-│   │   └── video.mp4
-│   ├── practical1.2/
-│   │   └── arrow-up.svg
-│   └── practical2.1/
-│       └── img.png
-├── css/
-│   ├── Style.css
-│   ├── practical1.2/
-│   │   ├── shared.css
-│   │   ├── style1.2.css
+├── main/
+│   ├── index.html
+│   └── style.css
+├── practical1.1/
+│   ├── practical1.1.html
+│   └── video.mp4
+├── practical1.2/
+│   ├── css/
 │   │   ├── section1.css
 │   │   ├── section2.css
 │   │   ├── section3.css
-│   │   └── section4.css
-│   ├── practical1.3/
-│   │   └── style1.3.css
-│   └── practical2.1/
-│       └── style2.1.css
-├── js/
-│   ├── practical1.3/
-│   │   └── script1.3.js
-│   └── practical2.1/
-│       └── script2.1.js
-├── practical1.1/
-│   └── practical1.1.html
-├── practical1.2/
-│   ├── Main.html
-│   ├── section1/
-│   │   └── section1.html
-│   ├── section2/
-│   │   └── section2.html
-│   ├── section3/
-│   │   └── section3.html
-│   └── section4/
-│       └── section4.html
+│   │   ├── section4.css
+│   │   ├── shared.css
+│   │   └── style1.2.css
+│   ├── html/
+│   │   ├── Main.html
+│   │   ├── section1.html
+│   │   ├── section2.html
+│   │   ├── section3.html
+│   │   └── section4.html
+│   ├── arrow-up.svg
+│   └── video.mp4
 ├── practical1.3/
-│   └── practical3.html
-└── practical2.1/
-    └── practical2.1.html
+│   ├── practical1.3.html
+│   ├── script1.3.js
+│   └── style1.3.css
+├── practical2.1/
+│   ├── img.png
+│   ├── practical2.1.html
+│   ├── script2.1.js
+│   ├── style2.1-copy.css
+│   └── style2.1.css
+└── README.md
 ```
 
 ## Технології
@@ -117,6 +107,6 @@ PracticalWorkWeb/
 
 ## Запуск
 
-Відкрити [сайт онлайн](https://tafegi.github.io/Web-Programming-Technologies/) або локально відкрити `index.html` у браузері.
+Відкрити [сайт онлайн](https://tafegi.github.io/Web-Programming-Technologies/main/) або локально відкрити `main/index.html` у браузері.
 
 Для завантаження зовнішніх зображень і перегляду відео YouTube потрібне підключення до інтернету.
